@@ -1,7 +1,7 @@
 # Introducción
-  * [Widestand](https://github.com/aciliainternet/ws/wiki/WideStand)
-  * [Definición de entidades](https://github.com/aciliainternet/ws/wiki/Entity)
-  * [CRUD](https://github.com/aciliainternet/ws/wiki/CRUD)
+  * [Widestand](https://github.com/aciliainternet/acilia.ws.core/wiki/WideStand)
+  * [Definición de entidades](https://github.com/aciliainternet/acilia.ws.core/wiki/Entity)
+  * [CRUD](https://github.com/aciliainternet/acilia.ws.core/wiki/CRUD)
 
 ***
 
