@@ -68,11 +68,9 @@ En el caso de que la entidad sea luego expuesta con una URL deberá tener un cam
 
 Ejemplo de implementación:
 ```php
-    /**
-     * #[Assert\Length(max: 128)]
-     * #[ORM\Column(name: 'job_slug', type: Types::STRING, length: 128)]
-     * #[Gedmo\Slug(updatable: false, unique: true, unique_base: 'domain', fields: ['title'])]
-     */
+     #[Assert\Length(max: 128)]
+     #[ORM\Column(name: 'job_slug', type: Types::STRING, length: 128)]
+     #[Gedmo\Slug(updatable: false, unique: true, unique_base: 'domain', fields: ['title'])]
     private string $slug;
 ```
 
