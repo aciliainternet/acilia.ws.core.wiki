@@ -4,6 +4,7 @@ WS ofrece la posibilidad de añadir en los listados del CMS la ejecución en _lo
 Para poder utilizar esta funcionalidad se debe sobreescribir el método `getBatchActions` de la clase `WS\Core\Library\CRUD\AbstractController` y se debe indicar qué acciones por lote están permitidas para dicho CRUD.
 
 Se debe implementar el método que define la clase `WS\Core\Library\CRUD\AbstractController`:
+
 ```php
 protected function getBatchActions(): array
 ```
