@@ -6,3 +6,4 @@
 ***
 
 # HowTo
+  * [Cómo trabajar con imágenes](https://github.com/aciliainternet/acilia.ws.core/wiki/Trabajar-con-im%C3%A1genes)
