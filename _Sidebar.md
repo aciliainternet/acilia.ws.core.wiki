@@ -6,7 +6,8 @@
 ***
 
 # HowTo
-  * [Cómo trabajar con imágenes](https://github.com/aciliainternet/acilia.ws.core/wiki/Trabajar-con-im%C3%A1genes)
+  * [Cómo trabajar con imágenes](https://github.com/aciliainternet/acilia.ws.core/wiki/Working-with-images)
+  * [Cómo trabajar con archivos](https://github.com/aciliainternet/acilia.ws.core/wiki/Working-with-files)
   * [Cómo personalizar un listado](https://github.com/aciliainternet/acilia.ws.core/wiki/Listing,-Order-and-Search)
   * [Cómo añadir funciones por lotes](https://github.com/aciliainternet/acilia.ws.core/wiki/Batch-actions)
   * [Cómo exportar datos y añadir formatos](https://github.com/aciliainternet/acilia.ws.core/wiki/Export-data-and-formats)
