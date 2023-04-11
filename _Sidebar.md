@@ -9,3 +9,8 @@
   * [Cómo trabajar con imágenes](https://github.com/aciliainternet/acilia.ws.core/wiki/Trabajar-con-im%C3%A1genes)
   * [Cómo personalizar un listado](https://github.com/aciliainternet/acilia.ws.core/wiki/Listing,-Order-and-Search)
   * [Cómo añadir funciones por lotes](https://github.com/aciliainternet/acilia.ws.core/wiki/Batch-actions)
+
+***
+
+# Helpers
+  * [Form types](https://github.com/aciliainternet/acilia.ws.core/wiki/Form-types)
