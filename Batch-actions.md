@@ -18,9 +18,7 @@ namespace App\Controller\CMS;
 
 use WS\Core\Library\CRUD\AbstractController;
 
-/**
- * @Route("/job", name="cms_job_")
- */
+#[Route('/job', name: 'cms_job_')]
 class JobController extends AbstractController
 {
     ...
