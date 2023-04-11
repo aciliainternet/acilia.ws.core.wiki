@@ -15,3 +15,4 @@
 
 # Helpers
   * [Form types](https://github.com/aciliainternet/acilia.ws.core/wiki/Form-types)
+  * [Settings definition](https://github.com/aciliainternet/acilia.ws.core/wiki/Settings-definition)
