@@ -1,6 +1,6 @@
 # Introducción
   * [Widestand](https://github.com/aciliainternet/acilia.ws.core/wiki)
-  * [Definición de entidades](https://github.com/aciliainternet/acilia.ws.core/wiki/Definici%C3%B3n-de-entidades)
+  * [Definición de entidades](https://github.com/aciliainternet/acilia.ws.core/wiki/Entities-definition)
   * [CRUD](https://github.com/aciliainternet/acilia.ws.core/wiki/CRUD)
 
 ***
