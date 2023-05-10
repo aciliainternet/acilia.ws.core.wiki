@@ -11,6 +11,8 @@
   * [Cómo personalizar un listado](https://github.com/aciliainternet/acilia.ws.core/wiki/Listing,-Order-and-Search)
   * [Cómo añadir funciones por lotes](https://github.com/aciliainternet/acilia.ws.core/wiki/Batch-actions)
   * [Cómo exportar datos y añadir formatos](https://github.com/aciliainternet/acilia.ws.core/wiki/Export-data-and-formats)
+  * [Cómo extender el sidebar](https://github.com/aciliainternet/acilia.ws.core/wiki/Sidebar)
+  * [Cómo extender el log de actividad](https://github.com/aciliainternet/acilia.ws.core/wiki/Activity-Log)
 
 ***
 
